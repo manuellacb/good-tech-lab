@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>The Frontiers of Impact Tech — Good Tech Lab</title>
+<meta name="description" content="The Frontiers of Impact Tech — Good Tech Lab's June 2019 report on the opportunities and challenges of impact technology across the 17 Global Goals." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light" />
+<link rel="stylesheet" href="vendor/pdfjs/pdf_viewer.css" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <button id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Toggle chapter navigation" aria-expanded="false" aria-controls="sidebar">
+    <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+  </button>
+  <div id="sidebarBackdrop" class="sidebar-backdrop" hidden></div>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+      <img class="wordmark" src="assets/brand/gtl-logo.png" alt="Good Tech Lab" />
+      <div class="published">Published June 2019</div>
+    </div>
+
+    <nav id="sidebarNav" class="sidebar-nav" aria-label="Chapters"></nav>
+
+    <div class="sidebar-footer">
+      <a class="download-link" href="assets/report.pdf" download="The-Frontiers-of-Impact-Tech-Good-Tech-Lab-2019.pdf">
+        <svg class="download-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M8 1v9.5M8 10.5L4.5 7M8 10.5L11.5 7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M2 12.5V14.5H14V12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Download PDF
+      </a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div id="pdfPanel" class="pdf-panel">
+      <div id="viewerContainer" class="pdfViewerContainer">
+        <div id="viewer" class="pdfViewer"></div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
